@@ -1,0 +1,13 @@
+ecosystem,package,version,repo,own_score,own_vulns,total_deps,direct_deps,transitive_deps,scored_deps,coverage_pct,mean_dep_score,p10_dep_score,min_dep_score,direct_mean_score,transitive_mean_score,inherited_gap,low_score_deps,vuln_deps,total_dep_vulns,weak_deps,weak_dep_pct
+NPM,express,5.3.0,github.com/expressjs/express,8.9,0,67,28,39,50,74.6,5.23,2.8,2.0,6.01,4.31,6.9,20,0,0,20,29.9
+NPM,fastify,5.12.8,github.com/fastify/fastify,8.4,0,47,15,32,35,74.5,5.17,2.3,1.8,6.2,4.64,6.6,16,0,0,16,34.0
+NPM,koa,3.3.0,github.com/koajs/koa,7.7,0,35,18,17,33,94.3,5.24,2.24,2.0,5.79,4.73,5.7,13,0,0,13,37.1
+NPM,axios,1.9.0,github.com/axios/axios,7.4,32,25,3,22,14,56.0,3.93,2.03,2.0,4.95,3.76,5.4,11,0,0,11,44.0
+NPM,superagent,10.4.2,github.com/ladjs/superagent,,0,44,9,35,27,61.4,3.83,2.34,2.0,3.85,3.82,,21,0,0,21,47.7
+NPM,socket.io,4.8.4,github.com/socketio/socket.io,6.5,0,20,6,14,17,85.0,6.06,3.84,2.8,5.98,6.1,3.7,3,2,3,5,25.0
+PYPI,requests,2.34.2,github.com/psf/requests,7.7,0,4,4,0,3,75.0,8.8,8.7,8.7,8.8,,-1.0,0,0,0,0,0.0
+PYPI,flask,3.1.3,github.com/pallets/flask,7.1,0,6,6,0,3,50.0,6.2,5.5,5.4,6.2,,1.7,0,0,0,0,0.0
+PYPI,fastapi,0.99.1,github.com/tiangolo/fastapi,6.9,1,5,3,2,5,100.0,7.38,5.96,5.4,7.6,7.05,1.5,0,1,14,1,20.0
+PYPI,pytest,9.2.0,github.com/pytest-dev/pytest,7.9,0,4,4,0,3,75.0,7.13,5.64,5.2,7.13,,2.7,0,0,0,0,0.0
+PYPI,celery,5.7.0,github.com/celery/celery,7.1,0,14,9,5,11,78.6,5.38,3.3,2.2,5.18,5.62,4.9,4,0,0,4,28.6
+PYPI,aiohttp,3.14.5,github.com/aio-libs/aiohttp,6.7,0,8,7,1,6,75.0,7.27,6.5,6.4,6.98,8.7,0.3,0,0,0,0,0.0
