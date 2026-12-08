@@ -1,0 +1,17 @@
+{
+  "description": "Balanced pilot sample of 12 widely used packages across npm (6) and PyPI (6)",
+  "packages": [
+    { "ecosystem": "NPM", "name": "express" },
+    { "ecosystem": "NPM", "name": "fastify" },
+    { "ecosystem": "NPM", "name": "koa" },
+    { "ecosystem": "NPM", "name": "axios" },
+    { "ecosystem": "NPM", "name": "superagent" },
+    { "ecosystem": "NPM", "name": "socket.io" },
+    { "ecosystem": "PYPI", "name": "requests" },
+    { "ecosystem": "PYPI", "name": "flask" },
+    { "ecosystem": "PYPI", "name": "fastapi" },
+    { "ecosystem": "PYPI", "name": "pytest" },
+    { "ecosystem": "PYPI", "name": "celery" },
+    { "ecosystem": "PYPI", "name": "aiohttp" }
+  ]
+}

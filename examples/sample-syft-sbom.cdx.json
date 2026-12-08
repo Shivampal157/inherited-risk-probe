@@ -1,0 +1,51 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "tools": [
+      {
+        "vendor": "anchore",
+        "name": "syft",
+        "version": "1.18.0"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "name": "sample-web-service",
+      "version": "0.1.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "requests",
+      "version": "2.32.3",
+      "purl": "pkg:pypi/requests@2.32.3"
+    },
+    {
+      "type": "library",
+      "name": "urllib3",
+      "version": "2.2.2",
+      "purl": "pkg:pypi/urllib3@2.2.2"
+    },
+    {
+      "type": "library",
+      "name": "certifi",
+      "version": "2024.7.4",
+      "purl": "pkg:pypi/certifi@2024.7.4"
+    },
+    {
+      "type": "library",
+      "name": "idna",
+      "version": "3.7",
+      "purl": "pkg:pypi/idna@3.7"
+    },
+    {
+      "type": "library",
+      "name": "charset-normalizer",
+      "version": "3.3.2",
+      "purl": "pkg:pypi/charset-normalizer@3.3.2"
+    }
+  ]
+}
